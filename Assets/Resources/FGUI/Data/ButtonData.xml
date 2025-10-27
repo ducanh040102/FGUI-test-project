@@ -1,0 +1,6 @@
+<Buttons>
+    <Button id="1" text="Nhà Giáo 2025" componentName="UIEventCompose" scriptName="UIEventComposeLogic"/>
+    <Button id="2" text="Nạp Liên Tiếp" componentName="UIConsecutiveRecharge" scriptName="UIEventComposeLogic"/>
+    <Button id="3" text="Ưu Đãi Nạp Đơn" componentName="UIRechargeAwardDay" scriptName="UIEventComposeLogic"/>
+    <Button id="4" text="Bách Bảo Rương" componentName="UISeashellEvent" scriptName="UIEventComposeLogic"/>
+</Buttons>

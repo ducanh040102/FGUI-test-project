@@ -91,6 +91,7 @@
     <component id="a2oi3e" name="content_4.xml" path="/components/compose/" exported="true"/>
     <component id="a2oi3f" name="content_5.xml" path="/components/compose/" exported="true"/>
     <component id="a2oi3h" name="content_2.xml" path="/components/recharge_award_day/" exported="true"/>
+    <component id="smpi3i" name="content_root.xml" path="/components/"/>
   </resources>
   <publish name="">
     <atlas name="Default" index="0"/>

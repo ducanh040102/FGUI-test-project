@@ -11,7 +11,7 @@
     <image id="n7_a2oi" name="2" src="ypwx1q" fileName="UI_NhaGiao2025/etc/frame.png" xy="-1928,296" size="392,98">
       <gearDisplay controller="button" pages="2"/>
     </image>
-    <richtext id="n4_r5nw" name="text" xy="58,21" size="308,42" font="ui://xsh5eg33r5nw2h" fontSize="30" color="#ffff00" align="center" vAlign="middle" autoSize="none" text="Nhà Giáo 2025"/>
+    <richtext id="n4_r5nw" name="title" xy="58,21" size="308,42" font="ui://xsh5eg33r5nw2h" fontSize="30" color="#ffff00" align="center" vAlign="middle" autoSize="none" text="Nhà Giáo 2025"/>
   </displayList>
   <Button/>
 </component>

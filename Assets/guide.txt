@@ -1,0 +1,70 @@
+                                                                                                                
+    
+ `UIPackage.AddPackage("path")`                                         Load một package (thư mục `.fui`, `.bytes`, `.png`…) từ `Resources`.        
+ `UIPackage.CreateObject("PackageName", "ComponentName")`               Tạo instance của component (UI).                                            
+ `UIPackage.RemovePackage("PackageName")`                               Gỡ package khỏi bộ nhớ.                                                     
+ `GComponent`                                                           Lớp gốc cho mọi UI component.                                               
+ `GRoot.inst`                                                           Root của toàn bộ giao diện. Dùng để `AddChild` popup hoặc UI toàn màn hình. 
+
+                                                                                                   
+    
+ `component.GetChild("name")`                                           Lấy child (nút, text, list…) trong component.     
+ `component.GetController("name")`                                      Lấy controller (thường dùng cho tab/page).        
+ `component.GetTransition("name")`                                      Lấy animation transition định nghĩa trong editor. 
+ `component.asButton` / `component.asLoader` / `component.asTextField`  Ép kiểu sang loại cụ thể.                         
+ `component.visible`                                                    Ẩn / hiện component.                              
+ `component.onClick.Add(Callback)`                                      Bắt sự kiện click.                                
+ `component.displayObject.gameObject`                                   Truy cập `GameObject` Unity thật (hiếm khi cần).  
+
+                               
+    
+ `AddChild(GObject child)`                                              Thêm đối tượng con.    
+ `RemoveChild(GObject child)`                                           Xóa đối tượng con.     
+ `RemoveChildren()`                                                     Xóa toàn bộ con.       
+ `GetChildAt(index)`                                                    Lấy con theo thứ tự.   
+ `numChildren`                                                          Số lượng con hiện tại. 
+
+                                                     
+    
+ `onClick.Add(() => {...})`                                             Gán callback click.                          
+ `onChanged.Add(() => {...})`                                           Dành cho toggle, slider, input text.         
+ `selected`                                                             (Button/Toggle) kiểm tra đang chọn hay chưa. 
+ `selectedIndex`                                                        (Controller/List) tab hiện tại.              
+ `SetSelectedPage("name")`                                              Chuyển sang tab/page.                        
+
+                                                                                                 
+    
+ `textField.text`                                                       Gán nội dung text.                                     
+ `textField.color = ColorUtility.TryParseHtmlString("#ff0000")`       Đổi màu chữ.                                           
+ `loader.url = UIPackage.GetItemURL("Package", "ImageName")`            Load hình từ atlas của FGUI.                           
+ `loader.icon`                                                          Load hình trực tiếp bằng URL (Unity Sprite hoặc path). 
+
+                                                    
+    
+ `SetXY(x, y)`                                                          Đặt vị trí.                       
+ `SetSize(w, h)`                                                        Đặt kích thước.                   
+ `TweenMoveX / TweenMoveY / TweenScale`                                 Animation builtin (nhẹ).         
+ `Transition.Play()`                                                    Chạy transition tạo trong Editor. 
+
+                                                                
+    
+ `GList.numItems`                                                       Số phần tử trong list.                     
+ `list.itemRenderer = RenderListItem;`                                  Hàm callback render từng item.             
+ `list.SetVirtual()`                                                    Kích hoạt chế độ ảo (tối ưu cho list lớn). 
+ `list.scrollPane.onPullDownRelease.Add()`                              Event kéo xuống.                           
+ `list.scrollPane.onScroll.Add()`                                       Event cuộn list.                           
+
+                                                              
+    
+ `UIPanel`                                                              Component để gắn UI từ FGUI vào scene Unity. 
+ `UIPanel.packageName / componentName`                                  Xác định UI nào sẽ render.                   
+ `UIPanel.ui`                                                           Truy cập root component (`GComponent`).      
+ `UIPanel.CreateUI()`                                                   Thủ công tạo UI.                             
+ `UIPanel.Refresh()`                                                    Cập nhật lại nội dung UI.                    
+
+                                      
+
+ `GRoot.inst.touchable`                                                 Bật/tắt toàn bộ input.      
+ `GRoot.inst.width`, `.height`                                          Lấy kích thước màn hình UI. 
+ `GRoot.inst.AddChild(UIPopup)`                                         Thêm UI con toàn màn hình.  
+ `GRoot.inst.CloseAllWindows()`                                         Đóng toàn bộ UI.            

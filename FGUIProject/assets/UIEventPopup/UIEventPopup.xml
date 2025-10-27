@@ -2,11 +2,8 @@
 <component size="1920,1080">
   <displayList>
     <image id="n1_ypwx" name="background" src="ypwx25" fileName="UI_NhaGiao2025/etc/frame4.png" xy="0,0"/>
-    <component id="n20_r5nw" name="btn0" src="r5nw2e" fileName="components/toggle_popup.xml" xy="0,225" size="0,100" group="n29_a2oi"/>
-    <component id="n26_a2oi" name="btn1" src="r5nw2e" fileName="components/toggle_popup.xml" xy="0,325" size="0,100" group="n29_a2oi"/>
-    <component id="n27_a2oi" name="btn2" src="r5nw2e" fileName="components/toggle_popup.xml" xy="0,425" size="0,100" group="n29_a2oi"/>
-    <component id="n28_a2oi" name="btn3" src="r5nw2e" fileName="components/toggle_popup.xml" xy="0,525" size="0,100" group="n29_a2oi"/>
-    <group id="n29_a2oi" name="btn" xy="0,225" size="0,400" advanced="true" layout="vt" colGap="416" excludeInvisibles="true"/>
     <component id="n21_r5nw" name="btn99" src="r5nw2w" fileName="components/button_close.xml" xy="1675,21"/>
+    <component id="n30_smpi" name="content_root" src="smpi3i" fileName="components/content_root.xml" xy="434,180"/>
+    <list id="n31_smpi" name="list_buttons" xy="0,221" size="373,585" layout="flow_vt" overflow="scroll" lineGap="5" defaultItem="ui://xsh5eg33r5nw2e"/>
   </displayList>
 </component>
