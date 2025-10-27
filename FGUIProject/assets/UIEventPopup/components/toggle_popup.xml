@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="392,100" extention="Button">
+  <controller name="button" pages="0,up,1,down,2,over,3,selectedOver" selected="0"/>
+  <displayList>
+    <image id="n3_r5nw" name="0" src="ypwx23" fileName="UI_NhaGiao2025/etc/frame6.png" xy="0,0">
+      <gearDisplay controller="button" pages="0"/>
+    </image>
+    <image id="n6_r5nw" name="1" src="ypwx1q" fileName="UI_NhaGiao2025/etc/frame.png" xy="0,0" size="392,98">
+      <gearDisplay controller="button" pages="1,3"/>
+    </image>
+    <image id="n7_a2oi" name="2" src="ypwx1q" fileName="UI_NhaGiao2025/etc/frame.png" xy="-1928,296" size="392,98">
+      <gearDisplay controller="button" pages="2"/>
+    </image>
+    <richtext id="n4_r5nw" name="text" xy="58,21" size="308,42" font="ui://xsh5eg33r5nw2h" fontSize="30" color="#ffff00" align="center" vAlign="middle" autoSize="none" text="Nhà Giáo 2025"/>
+  </displayList>
+  <Button/>
+</component>

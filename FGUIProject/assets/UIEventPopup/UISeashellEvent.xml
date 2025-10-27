@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="1200,800">
+  <displayList>
+    <image id="n9_a2oi" name="n9" src="ypwx1n" fileName="UI_NhaGiao2025/BBR/title.png" xy="288,-103"/>
+    <component id="n10_a2oi" name="n10" src="a2oi35" fileName="components/seashell_event/prefab_seashell_chuyenxu.xml" xy="3,27"/>
+    <component id="n11_a2oi" name="n11" src="a2oi33" fileName="components/seashell_event/prefab_seashell_event.xml" xy="3,285"/>
+    <component id="n12_a2oi" name="n12" src="a2oi36" fileName="components/seashell_event/button_ok.xml" xy="487,550"/>
+  </displayList>
+</component>

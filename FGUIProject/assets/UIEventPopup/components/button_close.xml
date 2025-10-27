@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="125,125" extention="Button">
+  <controller name="button" pages="0,up,1,down,2,over,3,selectedOver" selected="0"/>
+  <displayList>
+    <image id="n6_r5nw" name="0" src="ypwx20" fileName="UI_NhaGiao2025/etc/X.png" xy="0,0" size="125,125">
+      <gearDisplay controller="button" pages="0"/>
+    </image>
+    <image id="n7_r5nw" name="1" src="ypwx20" fileName="UI_NhaGiao2025/etc/X.png" xy="0,0" size="125,125">
+      <gearDisplay controller="button" pages="1,3"/>
+    </image>
+    <image id="n8_a2oi" name="2" src="ypwx20" fileName="UI_NhaGiao2025/etc/X.png" xy="21,25" size="125,125">
+      <gearDisplay controller="button" pages="2"/>
+    </image>
+  </displayList>
+  <Button/>
+</component>

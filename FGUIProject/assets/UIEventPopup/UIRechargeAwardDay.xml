@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="1200,800">
+  <displayList>
+    <image id="n12_a2oi" name="n12" src="ypwx29" fileName="UI_NhaGiao2025/UDND/title.png" xy="295,-100"/>
+    <component id="n9_a2oi" name="n9" src="a2oi38" fileName="components/recharge_award_day/toggle_1.xml" xy="0,0" group="n5_r5nw"/>
+    <component id="n10_a2oi" name="n10" src="a2oi39" fileName="components/recharge_award_day/toggle_2.xml" xy="241,0" group="n5_r5nw"/>
+    <group id="n5_r5nw" name="toggles" xy="0,0" size="482,111" advanced="true" layout="hz" excludeInvisibles="true"/>
+    <richtext id="n11_a2oi" name="n11" xy="0,125" size="1200,175" fontSize="24" color="#268639" autoSize="none" text="Thời gian sự kiện: &lt;b&gt;DATERANGE&lt;/b&gt;&#xA;Khi tiến hành chuyển KNB vào nhân vật, người chơi sẽ được nhận phần quà tương ứng với giá trị của gói nạp.&#xA;Mỗi gói nạp chỉ nhận quà &lt;color=#D20F39&gt;&lt;b&gt;1 lần/ngày&lt;/b&gt;&lt;/color&gt;.&#xA;Khi tích lũy &lt;color=#D20F39&gt;&lt;b&gt;đủ 5 lần&lt;/b&gt;&lt;/color&gt; nhận quà của 1 gói, sẽ được &lt;color=#D20F39&gt;&lt;b&gt;tặng thêm 1 phần quà&lt;/b&gt;&lt;/color&gt; của gói nạp xu đó."/>
+  </displayList>
+</component>

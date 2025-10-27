@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="1200,700">
+  <displayList>
+    <list id="n0_r5nw" name="n0" xy="0,0" size="1200,700" overflow="scroll"/>
+    <component id="n3_a2oi" name="n3" src="a2oi3b" fileName="components/recharge_award_day/prefab_award_day.xml" xy="0,0"/>
+  </displayList>
+</component>

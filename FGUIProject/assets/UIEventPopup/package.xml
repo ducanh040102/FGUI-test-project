@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<packageDescription id="xsh5eg33">
+  <resources>
+    <component id="mgnx0" name="UIEventPopup.xml" path="/" exported="true"/>
+    <image id="ypwx2" name="bg.png" path="/UI_NhaGiao2025/BBR/"/>
+    <image id="ypwx3" name="khung1.png" path="/UI_NhaGiao2025/TLNLT/"/>
+    <image id="ypwx4" name="c34dc1d011b2523a4ffe9753e7ad1d87d4c9362b1a2b64-YOI2s3_fw1200.png" path="/UI_NhaGiao2025/TLNLT/"/>
+    <image id="ypwx5" name="btn3s.png" path="/UI_NhaGiao2025/TLNLT/"/>
+    <image id="ypwx6" name="title.png" path="/UI_NhaGiao2025/TLCX/"/>
+    <image id="ypwx7" name="item.png" path="/UI_NhaGiao2025/TLCX/"/>
+    <image id="ypwx8" name="frame.png" path="/UI_NhaGiao2025/TLCX/"/>
+    <image id="ypwx9" name="Demo.png" path="/UI_NhaGiao2025/TLCX/"/>
+    <image id="ypwxa" name="Layer 13.png" path="/UI_NhaGiao2025/TLNLT/"/>
+    <image id="ypwxb" name="btn3_off.png" path="/UI_NhaGiao2025/TLCX/"/>
+    <image id="ypwxj" name="btn1.png" path="/UI_NhaGiao2025/TLCX/"/>
+    <image id="ypwxl" name="Popup_Nha_Giao_VN.png" path="/UI_NhaGiao2025/TLNLT/"/>
+    <image id="ypwxm" name="Tron.png" path="/UI_NhaGiao2025/TLNLT/"/>
+    <image id="ypwxn" name="frame.png" path="/UI_NhaGiao2025/UDND/"/>
+    <image id="ypwxo" name="Demo.png" path="/UI_NhaGiao2025/UDND/"/>
+    <image id="ypwxp" name="btn3_off.png" path="/UI_NhaGiao2025/UDND/"/>
+    <image id="ypwxq" name="title.png" path="/UI_NhaGiao2025/TOWER/"/>
+    <image id="ypwxr" name="frame8.png" path="/UI_NhaGiao2025/TOWER/"/>
+    <image id="ypwxs" name="frame7.png" path="/UI_NhaGiao2025/TOWER/"/>
+    <image id="ypwxt" name="frame6.png" path="/UI_NhaGiao2025/TOWER/"/>
+    <image id="ypwxu" name="tr3.png" path="/UI_NhaGiao2025/TLNLT/"/>
+    <image id="ypwxv" name="frame5.png" path="/UI_NhaGiao2025/TOWER/"/>
+    <image id="ypwxw" name="frame3.png" path="/UI_NhaGiao2025/TOWER/"/>
+    <image id="ypwxx" name="frame2.png" path="/UI_NhaGiao2025/TOWER/"/>
+    <image id="ypwxy" name="frame1.png" path="/UI_NhaGiao2025/TOWER/"/>
+    <image id="ypwxz" name="Demo.png" path="/UI_NhaGiao2025/TOWER/"/>
+    <image id="ypwx10" name="btn3_on.png" path="/UI_NhaGiao2025/TOWER/"/>
+    <image id="ypwx11" name="btn3_off.png" path="/UI_NhaGiao2025/TOWER/"/>
+    <image id="ypwx12" name="Tích Nạp Liên Tiếp.png" path="/UI_NhaGiao2025/TLNLT/"/>
+    <image id="ypwx13" name="frame4.png" path="/UI_NhaGiao2025/TOWER/"/>
+    <image id="ypwx17" name="item2.png" path="/UI_NhaGiao2025/COMPOSE/"/>
+    <image id="ypwx18" name="item.png" path="/UI_NhaGiao2025/COMPOSE/"/>
+    <image id="ypwx19" name="frame.png" path="/UI_NhaGiao2025/COMPOSE/"/>
+    <image id="ypwx1a" name="Demo.png" path="/UI_NhaGiao2025/COMPOSE/"/>
+    <image id="ypwx1b" name="btn3.png" path="/UI_NhaGiao2025/COMPOSE/"/>
+    <image id="ypwx1c" name="btn1.png" path="/UI_NhaGiao2025/COMPOSE/"/>
+    <image id="ypwx1d" name="toggle_on.png" path="/UI_NhaGiao2025/BBR/"/>
+    <image id="ypwx1e" name="title.png" path="/UI_NhaGiao2025/COMPOSE/"/>
+    <image id="ypwx1f" name="toggle_off.png" path="/UI_NhaGiao2025/BBR/"/>
+    <image id="ypwx1g" name="item_selected.png" path="/UI_NhaGiao2025/BBR/"/>
+    <image id="ypwx1h" name="item.png" path="/UI_NhaGiao2025/BBR/"/>
+    <image id="ypwx1i" name="frame1.png" path="/UI_NhaGiao2025/BBR/"/>
+    <image id="ypwx1j" name="Demo.png" path="/UI_NhaGiao2025/BBR/"/>
+    <image id="ypwx1k" name="btn3.png" path="/UI_NhaGiao2025/BBR/"/>
+    <image id="ypwx1l" name="btn2.png" path="/UI_NhaGiao2025/BBR/"/>
+    <image id="ypwx1m" name="btn1.png" path="/UI_NhaGiao2025/BBR/"/>
+    <image id="ypwx1n" name="title.png" path="/UI_NhaGiao2025/BBR/"/>
+    <image id="ypwx1o" name="btn1.png" path="/UI_NhaGiao2025/etc/"/>
+    <image id="ypwx1p" name="btn3.png" path="/UI_NhaGiao2025/etc/"/>
+    <image id="ypwx1q" name="frame.png" path="/UI_NhaGiao2025/etc/"/>
+    <image id="ypwx20" name="X.png" path="/UI_NhaGiao2025/etc/"/>
+    <image id="ypwx21" name="item2.png" path="/UI_NhaGiao2025/etc/"/>
+    <image id="ypwx22" name="item.png" path="/UI_NhaGiao2025/etc/"/>
+    <image id="ypwx23" name="frame6.png" path="/UI_NhaGiao2025/etc/"/>
+    <image id="ypwx25" name="frame4.png" path="/UI_NhaGiao2025/etc/" scale="tile" scale9grid="480,270,960,540" atlas="0"/>
+    <image id="ypwx26" name="frame3.png" path="/UI_NhaGiao2025/etc/"/>
+    <image id="ypwx27" name="frame2.png" path="/UI_NhaGiao2025/etc/"/>
+    <image id="ypwx28" name="item.png" path="/UI_NhaGiao2025/UDND/"/>
+    <image id="ypwx29" name="title.png" path="/UI_NhaGiao2025/UDND/"/>
+    <image id="r5nw2a" name="frame5.png" path="/UI_NhaGiao2025/etc/"/>
+    <component id="r5nw2e" name="toggle_popup.xml" path="/components/"/>
+    <font id="r5nw2f" name="Roboto Flex Bold.ttf" path="/fonts/" renderMode="" samplePointSize="16"/>
+    <font id="r5nw2g" name="Roboto Flex Regular.ttf" path="/fonts/" renderMode="" samplePointSize="16"/>
+    <font id="r5nw2h" name="UTM Androgyne.ttf" path="/fonts/" renderMode="" samplePointSize="16"/>
+    <component id="r5nw2i" name="UIEventCompose.xml" path="/" exported="true"/>
+    <component id="r5nw2j" name="toggle_1.xml" path="/components/compose/"/>
+    <component id="r5nw2p" name="toggle_2.xml" path="/components/compose/"/>
+    <component id="r5nw2q" name="toggle_3.xml" path="/components/compose/"/>
+    <component id="r5nw2r" name="toggle_4.xml" path="/components/compose/"/>
+    <component id="r5nw2s" name="toggle_5.xml" path="/components/compose/"/>
+    <component id="r5nw2t" name="content_1.xml" path="/components/compose/" exported="true"/>
+    <component id="r5nw2u" name="button_compose.xml" path="/components/compose/"/>
+    <component id="r5nw2v" name="prefab_compose.xml" path="/components/compose/" exported="true"/>
+    <component id="r5nw2w" name="button_close.xml" path="/components/"/>
+    <component id="a2oi30" name="UIConsecutiveRecharge.xml" path="/" exported="true"/>
+    <component id="a2oi31" name="UIRechargeAwardDay.xml" path="/" exported="true"/>
+    <component id="a2oi32" name="UISeashellEvent.xml" path="/" exported="true"/>
+    <component id="a2oi33" name="prefab_seashell_event.xml" path="/components/seashell_event/" exported="true"/>
+    <component id="a2oi35" name="prefab_seashell_chuyenxu.xml" path="/components/seashell_event/" exported="true"/>
+    <component id="a2oi36" name="button_ok.xml" path="/components/seashell_event/"/>
+    <component id="a2oi37" name="content_1.xml" path="/components/recharge_award_day/" exported="true"/>
+    <component id="a2oi38" name="toggle_1.xml" path="/components/recharge_award_day/"/>
+    <component id="a2oi39" name="toggle_2.xml" path="/components/recharge_award_day/"/>
+    <component id="a2oi3b" name="prefab_award_day.xml" path="/components/recharge_award_day/" exported="true"/>
+    <component id="a2oi3c" name="content_2.xml" path="/components/compose/" exported="true"/>
+    <component id="a2oi3d" name="content_3.xml" path="/components/compose/" exported="true"/>
+    <component id="a2oi3e" name="content_4.xml" path="/components/compose/" exported="true"/>
+    <component id="a2oi3f" name="content_5.xml" path="/components/compose/" exported="true"/>
+    <component id="a2oi3h" name="content_2.xml" path="/components/recharge_award_day/" exported="true"/>
+  </resources>
+  <publish name="">
+    <atlas name="Default" index="0"/>
+  </publish>
+</packageDescription>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="1200,800">
+  <displayList>
+    <component id="n0_r5nw" name="n0" src="r5nw2j" fileName="components/compose/toggle_1.xml" xy="0,2" size="240,98" group="n5_r5nw"/>
+    <component id="n1_r5nw" name="n1" src="r5nw2p" fileName="components/compose/toggle_2.xml" xy="240,2" size="240,98" group="n5_r5nw"/>
+    <component id="n2_r5nw" name="n2" src="r5nw2q" fileName="components/compose/toggle_3.xml" xy="480,0" size="240,98" group="n5_r5nw"/>
+    <component id="n3_r5nw" name="n3" src="r5nw2r" fileName="components/compose/toggle_4.xml" xy="720,2" size="240,98" group="n5_r5nw"/>
+    <component id="n4_r5nw" name="n4" src="r5nw2s" fileName="components/compose/toggle_5.xml" xy="960,0" size="240,98" group="n5_r5nw"/>
+    <group id="n5_r5nw" name="toggles" xy="0,0" size="1200,100" advanced="true" layout="hz" excludeInvisibles="true"/>
+    <image id="n6_r5nw" name="title" src="ypwx1e" fileName="UI_NhaGiao2025/COMPOSE/title.png" xy="138,-163"/>
+    <component id="n8_r5nw" name="n8" src="r5nw2t" fileName="components/compose/content_1.xml" xy="0,100"/>
+  </displayList>
+</component>

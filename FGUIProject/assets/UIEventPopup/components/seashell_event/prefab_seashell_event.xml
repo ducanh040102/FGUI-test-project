@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="1193,250">
+  <displayList>
+    <image id="n0_r5nw" name="n0" src="ypwx19" fileName="UI_NhaGiao2025/COMPOSE/frame.png" xy="0,31" size="1193,217"/>
+    <image id="n6_a2oi" name="n6" src="ypwx27" fileName="UI_NhaGiao2025/etc/frame2.png" xy="61,-16" size="526,94"/>
+    <richtext id="n5_a2oi" name="n5" xy="64,86" size="1066,136" font="ui://xsh5eg33r5nw2h" fontSize="28" color="#bc490a" autoSize="none" text="Trong thời gian &lt;color=#bc490a&gt;&lt;b&gt;05:00 10/12 - 5:00 17/12&lt;/b&gt;&lt;/color&gt;, cứ mỗi &lt;color=#bc490a&gt;&lt;b&gt;50 KNB&lt;/b&gt;&lt;/color&gt; được chuyển vào nhân vật sẽ nhận được &lt;color=#bc490a&gt;&lt;b&gt;1 Vé Bách bảo rương [sự kiện]&lt;/b&gt;&lt;/color&gt; miễn phí để tham gia Vòng Quay Tình Nhân."/>
+    <richtext id="n7_a2oi" name="n7" xy="147,11" size="379,39" font="ui://xsh5eg33r5nw2h" fontSize="28" color="#bc490a" align="center" autoSize="none" bold="true" text="Chuyển xu nhận vé"/>
+  </displayList>
+</component>
