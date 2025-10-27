@@ -1,0 +1,468 @@
+fileFormatVersion: 2
+guid: 6a3f2469cfd5f0e4793643ba6b31b840
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6507030323387110195
+    second: UIEventPopup_atlas0_0
+  - first:
+      213: 2977143167186425414
+    second: UIEventPopup_atlas0_1
+  - first:
+      213: -4319079642675161112
+    second: UIEventPopup_atlas0_2
+  - first:
+      213: 3759068148189073140
+    second: UIEventPopup_atlas0_3
+  - first:
+      213: 3351808626155510936
+    second: UIEventPopup_atlas0_4
+  - first:
+      213: 3014541310411260978
+    second: UIEventPopup_atlas0_5
+  - first:
+      213: -1347518424350112651
+    second: UIEventPopup_atlas0_6
+  - first:
+      213: -312919444219922390
+    second: UIEventPopup_atlas0_7
+  - first:
+      213: 8503565934123692449
+    second: UIEventPopup_atlas0_8
+  - first:
+      213: 4490127294994994711
+    second: UIEventPopup_atlas0_9
+  - first:
+      213: -3359349212814419147
+    second: UIEventPopup_atlas0_10
+  - first:
+      213: 6001360116813200673
+    second: UIEventPopup_atlas0_11
+  - first:
+      213: -7315301112527562872
+    second: UIEventPopup_atlas0_12
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: UIEventPopup_atlas0_0
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 967
+        width: 1867
+        height: 1080
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3331f287a9d9d4a50800000000000000
+      internalID: 6507030323387110195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UIEventPopup_atlas0_1
+      rect:
+        serializedVersion: 2
+        x: 1921
+        y: 1645
+        width: 112
+        height: 403
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 646d0addfefe05920800000000000000
+      internalID: 2977143167186425414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UIEventPopup_atlas0_2
+      rect:
+        serializedVersion: 2
+        x: 1921
+        y: 1251
+        width: 100
+        height: 394
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e7d9bdc2fb8f04c0800000000000000
+      internalID: -4319079642675161112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UIEventPopup_atlas0_3
+      rect:
+        serializedVersion: 2
+        x: 1921
+        y: 1008
+        width: 108
+        height: 243
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fe8b4b7094ea2430800000000000000
+      internalID: 3759068148189073140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UIEventPopup_atlas0_4
+      rect:
+        serializedVersion: 2
+        x: 2025
+        y: 1221
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89cd615df24048e20800000000000000
+      internalID: 3351808626155510936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UIEventPopup_atlas0_5
+      rect:
+        serializedVersion: 2
+        x: 1921
+        y: 765
+        width: 108
+        height: 243
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 234cdcf995dc5d920800000000000000
+      internalID: 3014541310411260978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UIEventPopup_atlas0_6
+      rect:
+        serializedVersion: 2
+        x: 2025
+        y: 978
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 574415ce127ac4de0800000000000000
+      internalID: -1347518424350112651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UIEventPopup_atlas0_7
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 745
+        width: 1194
+        height: 222
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2875f36c6948abf0800000000000000
+      internalID: -312919444219922390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UIEventPopup_atlas0_8
+      rect:
+        serializedVersion: 2
+        x: 1194
+        y: 41
+        width: 163
+        height: 926
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a13e8bc92cb20670800000000000000
+      internalID: 8503565934123692449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UIEventPopup_atlas0_9
+      rect:
+        serializedVersion: 2
+        x: 1357
+        y: 656
+        width: 312
+        height: 311
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 716567e2cf2205e30800000000000000
+      internalID: 4490127294994994711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UIEventPopup_atlas0_10
+      rect:
+        serializedVersion: 2
+        x: 1669
+        y: 878
+        width: 219
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53b55b580b13161d0800000000000000
+      internalID: -3359349212814419147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UIEventPopup_atlas0_11
+      rect:
+        serializedVersion: 2
+        x: 1669
+        y: 686
+        width: 196
+        height: 192
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12df8dbca3d194350800000000000000
+      internalID: 6001360116813200673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UIEventPopup_atlas0_12
+      rect:
+        serializedVersion: 2
+        x: 1865
+        y: 661
+        width: 104
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88756c27564da7a90800000000000000
+      internalID: -7315301112527562872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      UIEventPopup_atlas0_0: 6507030323387110195
+      UIEventPopup_atlas0_1: 2977143167186425414
+      UIEventPopup_atlas0_10: -3359349212814419147
+      UIEventPopup_atlas0_11: 6001360116813200673
+      UIEventPopup_atlas0_12: -7315301112527562872
+      UIEventPopup_atlas0_2: -4319079642675161112
+      UIEventPopup_atlas0_3: 3759068148189073140
+      UIEventPopup_atlas0_4: 3351808626155510936
+      UIEventPopup_atlas0_5: 3014541310411260978
+      UIEventPopup_atlas0_6: -1347518424350112651
+      UIEventPopup_atlas0_7: -312919444219922390
+      UIEventPopup_atlas0_8: 8503565934123692449
+      UIEventPopup_atlas0_9: 4490127294994994711
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

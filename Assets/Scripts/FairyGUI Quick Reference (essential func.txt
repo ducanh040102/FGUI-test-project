@@ -1,0 +1,119 @@
+FairyGUI Quick Reference (essential functions & usage)
+----------------------------------------------------
+
+1) Package / resource loading
+- UIPackage.AddPackage(string packagePath)
+  Load package by path (often published into Assets or Resources).
+  Example:
+    UIPackage.AddPackage("FGUI/UIEventPopup_fui");
+
+- UIPackage.AddPackage(TextAsset bytes)
+  Use when you published .bytes into Resources:
+    TextAsset ta = Resources.Load<TextAsset>("FGUI/UIEventPopup_fui");
+    UIPackage.AddPackage(ta);
+
+- UIPackage.AddPackage(AssetBundle bundle)
+  For AssetBundle workflow.
+
+- UIPackage.RemovePackage(string packageName)
+- UIPackage.GetByName(string name)
+- UIPackage.GetItemURL(string pkgName, string itemName)
+
+2) Create objects from packages
+- UIPackage.CreateObject(string packageName, string componentName)
+  Returns GObject; usually cast:
+    GComponent c = UIPackage.CreateObject("UIEventPopup", "UIEventPopup").asCom;
+
+- UIPackage.CreateObject(string url)
+  Where url = UIPackage.GetItemURL(...)
+
+3) Custom components (register class)
+- UIObjectFactory.SetPackageItemExtension(string pkgName, string itemName, Type type)
+  Register your GComponent subclass so CreateObject returns typed instance:
+    UIObjectFactory.SetPackageItemExtension("UIEventPopup", "UIEventCompose", typeof(UIEventCompose));
+
+- Alternative: use "ui://pkg/item" as first arg.
+
+4) Add UI to screen
+- GRoot.inst.AddChild(GObject obj)
+- GRoot.inst.RemoveChild(GObject obj)
+- UIPanel on a GameObject: this.GetComponent<UIPanel>().ui returns a GComponent rooted to that panel.
+
+5) Common GObject / GComponent operations
+- GetChild(string name), GetChildAt(int index)
+- asButton / asCom / asTextField / asList / asGroup / asLoader
+- obj.x, obj.y, obj.width, obj.height, obj.visible, obj.alpha
+- ((GTextField)myText).text = "hello";
+
+6) Events
+- obj.onClick.Add(() => { /*...*/ });
+- obj.onClick.Add(EventListener callback) (EventContext provided)
+- Stage.inst.onKeyDown.Add(OnKeyDown) — keyboard
+- Event handler:
+    void OnKeyDown(EventContext ctx) {
+      if (ctx.inputEvent.keyCode == KeyCode.Escape) ...
+    }
+
+7) Controllers (state switching)
+- Controller ctrl = myCom.GetController("c0");
+- ctrl.selectedIndex = 1; or ctrl.selectedPage = "page1";
+
+8) Transitions & hooks
+- Transition t = myCom.GetTransition("t0");
+- t.Play(onComplete);
+- t.Play(times, delay, onComplete);
+- t.Stop();
+- t.SetHook("hookName", Action) — call from editor hook point.
+
+9) Tweens
+- GTween.To(startValue, endValue, duration).SetEase(EaseType).OnUpdate(callback);
+  Example:
+    GTween.To(0, 100, 0.5f).OnUpdate((GTweener tw) => label.text = Mathf.Floor(tw.value.x).ToString());
+
+10) Lists
+- GList: list.itemRenderer = RenderItem;
+- list.numItems = data.Count;
+- list.AddItemFromPool(), list.RemoveChildToPool(index), SetVirtual()
+
+11) Windows / Popups
+- Window.Show() / Hide() for Window-derived objects.
+- For GComponent popups: GRoot.inst.AddChild(component) and GRoot.inst.RemoveChild(component)
+- Modal: use Window.modal property or implement overlay.
+
+12) Custom component lifecycle
+- Override ConstructFromXML(FairyGUI.Utils.XML xml) in your GComponent subclass:
+    protected override void ConstructFromXML(XML xml) {
+      base.ConstructFromXML(xml);
+      var btn = GetChild("close")?.asButton;
+      if (btn != null) btn.onClick.Add(() => { this.RemoveFromParent(); });
+    }
+
+13) Resources & AssetBundles
+- Resources workflow (TextAsset):
+    TextAsset ta = Resources.Load<TextAsset>("FGUI/MyPackage.bytes");
+    UIPackage.AddPackage(ta);
+
+- AssetBundle workflow:
+    load bundle, then UIPackage.AddPackage(bundle);
+
+14) Debugging helpers
+- List package items after AddPackage:
+    var pkg = UIPackage.GetByName("UIEventPopup");
+    foreach (var it in pkg.items) Debug.Log(it.name + " : " + it.type);
+
+15) Typical workflow for toggle/menu with child components
+- Publish package from FairyGUI Editor into project.
+- Load package in Start(): UIPackage.AddPackage(...)
+- Register component classes: UIObjectFactory.SetPackageItemExtension(...)
+- Create main view: GComponent main = UIPackage.CreateObject(pkg, "Main").asCom;
+- Add to root: GRoot.inst.AddChild(main);
+- Get buttons: main.GetChild("b1").onClick.Add(() => ShowPage("UIEventCompose"));
+- Show child page: create via UIPackage.CreateObject(pkg, childName).asCom and AddChild to a container inside main (or GRoot).
+- Optionally cache created pages to reuse and play transitions via page.GetTransition("t0").Play().
+
+Keep a small helper pattern:
+- Cache pages in Dictionary<string,GComponent>
+- Use parentContainer.RemoveChildren() then parentContainer.AddChild(page)
+- Play transition hooks or GTween inside child ConstructFromXML
+
+End of reference.
